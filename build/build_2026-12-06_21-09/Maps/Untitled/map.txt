@@ -1,7 +1,0 @@
-version 1
-name Untitled
-grid 64 32 32 0 1 1
-wall 6 15 12 15 0.3
-wall 6 14 6 11 0.3
-wall 13 15 13 11 0.3
-wall 6 11 13 11 0.3

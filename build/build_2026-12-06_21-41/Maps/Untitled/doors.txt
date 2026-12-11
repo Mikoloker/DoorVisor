@@ -1,2 +1,0 @@
-# id ip x y angle length name
-1 192.168.1.100 6 14.5 90 0.85 Vhod

@@ -1,1 +1,0 @@
-start DoorVisor.exe -editor -map Untitled
