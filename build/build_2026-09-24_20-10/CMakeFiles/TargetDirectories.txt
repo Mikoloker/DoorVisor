@@ -1,0 +1,3 @@
+C:/DoorVisor/build/build_2026-09-24_20-10/CMakeFiles/DoorVisor.dir
+C:/DoorVisor/build/build_2026-09-24_20-10/CMakeFiles/edit_cache.dir
+C:/DoorVisor/build/build_2026-09-24_20-10/CMakeFiles/rebuild_cache.dir

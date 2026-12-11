@@ -1,0 +1,13 @@
+# ninja log v7
+32	933	8119730459424202	CMakeFiles/DoorVisor.dir/MainBase/resources.rc.obj	cbb97e5f26980305
+48	9624	8119730459580445	CMakeFiles/DoorVisor.dir/Systems/MapProject.cpp.obj	ae70716ae059bcd6
+938	12024	8119730468499994	CMakeFiles/DoorVisor.dir/ThirdParty/imgui/imgui_tables.cpp.obj	6caeee27702b6fc2
+66	13920	8119730459736681	CMakeFiles/DoorVisor.dir/Systems/NetworkServer.cpp.obj	af54c66df6429d77
+108	16310	8119730460205412	CMakeFiles/DoorVisor.dir/ThirdParty/imgui/imgui_draw.cpp.obj	55cb911c0ed7f434
+18	16578	8119730459267957	CMakeFiles/DoorVisor.dir/MainBase/main.cpp.obj	609b8bdb46bccfa
+12031	21192	8119730579453709	CMakeFiles/DoorVisor.dir/ThirdParty/imgui/imgui_demo.cpp.obj	accff0cdf7aa4f5b
+13927	22700	8119730598409329	CMakeFiles/DoorVisor.dir/ThirdParty/imgui/backends/imgui_impl_win32.cpp.obj	c04ffa77d30ea4d0
+16311	22789	8119730622161709	CMakeFiles/DoorVisor.dir/ThirdParty/imgui/backends/imgui_impl_opengl3.cpp.obj	5e93e78af020ddb6
+93	24646	8119730460049184	CMakeFiles/DoorVisor.dir/ThirdParty/imgui/imgui.cpp.obj	f6aa11abbc9bdb67
+9636	24922	8119730555493658	CMakeFiles/DoorVisor.dir/ThirdParty/imgui/imgui_widgets.cpp.obj	306f97612c315f79
+24923	28456	8119730708292455	DoorVisor.exe	a51a8d6da3047fae
